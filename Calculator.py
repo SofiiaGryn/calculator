@@ -17,7 +17,7 @@ class Calculator:
       
     def __init__(self) -> None:
         """Initialize the calculator with memory set to 0.0."""
-        self._memory: float = 0.0
+        self._memory: float = 0.0 #._memory is non-public variable named with PEP8 convention
     
     def __str__(self) -> str:
         """Return a readable representation of the calculator.
@@ -161,7 +161,6 @@ class Calculator:
 
 def main():
         c = Calculator()
-        c._memory = 10
 
 if __name__ == "__main__":
         main()
